@@ -216,3 +216,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-local benchmark artifacts
+.venv*/
+build-llama-cuda/
+torchinductor_vladi/
+.codex
+.env.*
+
+# Large local model/checkpoint artifacts, if copied here later
+models/
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.pth
